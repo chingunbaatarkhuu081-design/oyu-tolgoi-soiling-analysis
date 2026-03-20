@@ -1,0 +1,13 @@
+month,month_name,glob_eff_kwh_m2,days,e_actual_2025_kwh,t_module_c,source_e_actual,source_glob_eff
+1,1-р сар,136.3,31,4369.7,12,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+2,2-р сар,137.5,28,4573.7,14,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+3,3-р сар,188.8,31,4256.0,25,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+4,4-р сар,178.9,30,2570.2,38,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+5,5-р сар,167.8,31,2101.6,48,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+6,6-р сар,166.7,30,1806.2,55,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+7,7-р сар,161.1,31,1914.3,60,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+8,8-р сар,158.5,31,2008.9,57,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+9,9-р сар,162.6,30,2175.6,45,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+10,10-р сар,172.8,31,2867.2,30,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+11,11-р сар,145.1,30,3933.8,18,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0
+12,12-р сар,123.8,31,4729.5,10,ATESS сервер 2025 тайлан,PVsyst Meteonorm 8.0

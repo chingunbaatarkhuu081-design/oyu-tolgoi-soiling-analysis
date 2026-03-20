@@ -1,0 +1,3 @@
+# Нэмэлт суулгалт шаардлагагүй — Python стандарт номын сан л хэрэглэнэ
+# No additional packages required — uses Python standard library only
+# Python >= 3.8
